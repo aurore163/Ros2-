@@ -1,0 +1,2 @@
+Invoking command in '/home/x/ros2_ws/build/arm_interfaces': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/x/ros2_ws/install/my_robot:/opt/ros/humble /usr/bin/cmake --build /home/x/ros2_ws/build/arm_interfaces -- -j32 -l32
+Invoked command in '/home/x/ros2_ws/build/arm_interfaces' returned '2': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/x/ros2_ws/install/my_robot:/opt/ros/humble /usr/bin/cmake --build /home/x/ros2_ws/build/arm_interfaces -- -j32 -l32

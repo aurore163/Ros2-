@@ -1,0 +1,4 @@
+[console_scripts]
+my_publisher = my_robot.my_publisher:main
+my_subscriber = my_robot.my_subscriber:main
+
