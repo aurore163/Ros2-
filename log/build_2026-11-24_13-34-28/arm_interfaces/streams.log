@@ -1,0 +1,12 @@
+[0.010s] Invoking command in '/home/x/ros2_ws/build/arm_interfaces': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/x/ros2_ws/build/arm_interfaces -- -j32 -l32
+[0.069s] failed to create symbolic link '/home/x/ros2_ws/build/arm_interfaces/ament_cmake_python/arm_interfaces/arm_interfaces' because existing path cannot be removed: Is a directory
+[0.069s] [  3%] Built target arm_interfaces__cpp
+[0.070s] gmake[2]: *** [CMakeFiles/ament_cmake_python_symlink_arm_interfaces.dir/build.make:70：CMakeFiles/ament_cmake_python_symlink_arm_interfaces] 错误 1
+[0.070s] gmake[1]: *** [CMakeFiles/Makefile2:440：CMakeFiles/ament_cmake_python_symlink_arm_interfaces.dir/all] 错误 2
+[0.070s] gmake[1]: *** 正在等待未完成的任务....
+[0.071s] [  6%] Built target arm_interfaces__rs
+[0.076s] [ 15%] Built target arm_interfaces__rosidl_generator_c
+[0.093s] [ 25%] Built target arm_interfaces__rosidl_typesupport_cpp
+[0.093s] [ 34%] Built target arm_interfaces__rosidl_typesupport_fastrtps_cpp
+[0.094s] gmake: *** [Makefile:146：all] 错误 2
+[0.097s] Invoked command in '/home/x/ros2_ws/build/arm_interfaces' returned '2': CMAKE_PREFIX_PATH=/opt/ros/humble /usr/bin/cmake --build /home/x/ros2_ws/build/arm_interfaces -- -j32 -l32

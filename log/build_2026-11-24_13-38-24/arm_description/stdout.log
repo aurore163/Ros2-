@@ -1,0 +1,17 @@
+-- Install configuration: ""
+-- Execute custom install script
+-- Symlinking: /home/x/ros2_ws/install/arm_description/share/ament_index/resource_index/package_run_dependencies/arm_description
+-- Symlinking: /home/x/ros2_ws/install/arm_description/share/ament_index/resource_index/parent_prefix_path/arm_description
+-- Symlinking: /home/x/ros2_ws/install/arm_description/share/arm_description/environment/ament_prefix_path.sh
+-- Symlinking: /home/x/ros2_ws/install/arm_description/share/arm_description/environment/ament_prefix_path.dsv
+-- Symlinking: /home/x/ros2_ws/install/arm_description/share/arm_description/environment/path.sh
+-- Symlinking: /home/x/ros2_ws/install/arm_description/share/arm_description/environment/path.dsv
+-- Symlinking: /home/x/ros2_ws/install/arm_description/share/arm_description/local_setup.bash
+-- Symlinking: /home/x/ros2_ws/install/arm_description/share/arm_description/local_setup.sh
+-- Symlinking: /home/x/ros2_ws/install/arm_description/share/arm_description/local_setup.zsh
+-- Symlinking: /home/x/ros2_ws/install/arm_description/share/arm_description/local_setup.dsv
+-- Symlinking: /home/x/ros2_ws/install/arm_description/share/arm_description/package.dsv
+-- Symlinking: /home/x/ros2_ws/install/arm_description/share/ament_index/resource_index/packages/arm_description
+-- Symlinking: /home/x/ros2_ws/install/arm_description/share/arm_description/cmake/arm_descriptionConfig.cmake
+-- Symlinking: /home/x/ros2_ws/install/arm_description/share/arm_description/cmake/arm_descriptionConfig-version.cmake
+-- Symlinking: /home/x/ros2_ws/install/arm_description/share/arm_description/package.xml

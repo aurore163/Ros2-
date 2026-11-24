@@ -1,0 +1,5 @@
+[  3%] Built target arm_interfaces__cpp
+[  6%] Built target arm_interfaces__rs
+[ 15%] Built target arm_interfaces__rosidl_generator_c
+[ 25%] Built target arm_interfaces__rosidl_typesupport_cpp
+[ 34%] Built target arm_interfaces__rosidl_typesupport_fastrtps_cpp

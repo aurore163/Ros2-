@@ -9,10 +9,9 @@ class MyPublisher(Node):
         self.publisher = self.create_publisher(JointState,'joint_states',10,)
         self.counter = 0
         self.timer = self.create_timer(1.0, self.publish_message)
-        self.get_logger().info('发布者已启动，正在向 /joint_angles 发送消息')
+        self.get_logger().info('发布者已启动，正在向 /joint_states 发送消息')
 
     def publish_message(self) -> None:
-        msg = JointAngles()
         msg = JointState()
         msg.name = [
             'joint1',
@@ -22,10 +21,10 @@ class MyPublisher(Node):
             'joint5',
             'joint6',
         ]
-        msg.position = [0.0, 0.2, 0.4, 0.0, -0.3, 0.1]
-        self.publisher.publish(msg)
-        self.get_logger().info(f'发布消息: {msg.position}')
         msg.header.stamp = self.get_clock().now().to_msg()
+        msg.position = [0.0, 0.2, 0.4, 0.0, -0.3, 0.1]
+        self.get_logger().info(f'发布消息: {msg.position}')
+        self.publisher.publish(msg) 
 
 
 def main(args=None) -> None:

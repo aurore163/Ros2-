@@ -1,0 +1,1 @@
+/home/x/ros2_ws/build/arm_interfaces/rosidl_generator_py/arm_interfaces/__init__.py

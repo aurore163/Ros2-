@@ -1,1 +1,1 @@
-
+/home/x/ros2_ws/build/arm_interfaces/ament_cmake_python/arm_interfaces/arm_interfaces.egg-info/dependency_links.txt

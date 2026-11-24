@@ -1,1 +1,1 @@
-float64[] positions
+/home/x/ros2_ws/src/arm_interfaces/msg/JointAngles.msg

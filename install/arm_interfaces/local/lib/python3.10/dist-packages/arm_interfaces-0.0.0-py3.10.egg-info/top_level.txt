@@ -1,1 +1,1 @@
-arm_interfaces
+/home/x/ros2_ws/build/arm_interfaces/ament_cmake_python/arm_interfaces/arm_interfaces.egg-info/top_level.txt

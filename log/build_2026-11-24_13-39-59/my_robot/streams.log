@@ -1,0 +1,18 @@
+[0.295s] Invoking command in '/home/x/ros2_ws/build/my_robot': CMAKE_PREFIX_PATH=/home/x/ros2_ws/install/arm_interfaces:/home/x/ros2_ws/install/arm_description PYTHONPATH=/home/x/ros2_ws/build/my_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/x/ros2_ws/install/my_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/x/ros2_ws/build/my_robot/build --no-deps symlink_data
+[0.413s] running develop
+[0.478s] running egg_info
+[0.478s] writing my_robot.egg-info/PKG-INFO
+[0.478s] writing dependency_links to my_robot.egg-info/dependency_links.txt
+[0.478s] writing entry points to my_robot.egg-info/entry_points.txt
+[0.478s] writing requirements to my_robot.egg-info/requires.txt
+[0.478s] writing top-level names to my_robot.egg-info/top_level.txt
+[0.479s] reading manifest file 'my_robot.egg-info/SOURCES.txt'
+[0.479s] writing manifest file 'my_robot.egg-info/SOURCES.txt'
+[0.480s] running build_ext
+[0.480s] Creating /home/x/ros2_ws/install/my_robot/lib/python3.10/site-packages/my-robot.egg-link (link to .)
+[0.480s] Installing my_publisher script to /home/x/ros2_ws/install/my_robot/lib/my_robot
+[0.481s] Installing my_subscriber script to /home/x/ros2_ws/install/my_robot/lib/my_robot
+[0.481s] 
+[0.481s] Installed /home/x/ros2_ws/build/my_robot
+[0.481s] running symlink_data
+[0.496s] Invoked command in '/home/x/ros2_ws/build/my_robot' returned '0': CMAKE_PREFIX_PATH=/home/x/ros2_ws/install/arm_interfaces:/home/x/ros2_ws/install/arm_description PYTHONPATH=/home/x/ros2_ws/build/my_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/x/ros2_ws/install/my_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/x/ros2_ws/build/my_robot/build --no-deps symlink_data

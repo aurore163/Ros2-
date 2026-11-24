@@ -1,1 +1,1 @@
-from arm_interfaces.msg._joint_angles import JointAngles  # noqa: F401
+/home/x/ros2_ws/build/arm_interfaces/rosidl_generator_py/arm_interfaces/msg/__init__.py

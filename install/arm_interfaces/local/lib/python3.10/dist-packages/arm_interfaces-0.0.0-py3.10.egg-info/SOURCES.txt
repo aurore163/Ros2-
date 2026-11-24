@@ -1,8 +1,1 @@
-setup.py
-arm_interfaces/__init__.py
-arm_interfaces.egg-info/PKG-INFO
-arm_interfaces.egg-info/SOURCES.txt
-arm_interfaces.egg-info/dependency_links.txt
-arm_interfaces.egg-info/top_level.txt
-arm_interfaces/msg/__init__.py
-arm_interfaces/msg/_joint_angles.py
+/home/x/ros2_ws/build/arm_interfaces/ament_cmake_python/arm_interfaces/arm_interfaces.egg-info/SOURCES.txt
